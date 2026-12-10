@@ -1,0 +1,16 @@
+Order_ID,Order_Date,Product,Category,Region,Quantity,Unit_Price,Profit,Revenue,Total Revenue,Total Profit
+1001,05-01-2026,Laptop,Electronics,North,2,55000,8000,110000,708500,55550
+1002,08-01-2026,Mobile,Electronics,South,3,20000,4500,60000,,
+1003,12-01-2026,Headphones,Accessories,East,5,2500,750,12500,,
+1004,18-01-2026,Office Chair,Furniture,West,2,7000,1800,14000,,
+1005,03-02-2026,Laptop,Electronics,South,1,55000,4000,55000,,
+1006,09-02-2026,Mobile,Electronics,North,4,20000,6000,80000,,
+1007,14-02-2026,Keyboard,Accessories,West,6,1500,900,9000,,
+1008,20-02-2026,Office Chair,Furniture,East,3,7000,2700,21000,,
+1009,02-03-2026,Laptop,Electronics,East,2,55000,8500,110000,,
+1010,07-03-2026,Mobile,Electronics,West,2,20000,3000,40000,,
+1011,15-03-2026,Headphones,Accessories,North,8,2500,1200,20000,,
+1012,22-03-2026,Office Chair,Furniture,South,1,7000,900,7000,,
+1013,04-04-2026,Keyboard,Accessories,East,10,1500,1600,15000,,
+1014,11-04-2026,Laptop,Electronics,West,1,55000,4200,55000,,
+1015,19-04-2026,Mobile,Electronics,East,5,20000,7500,100000,,
